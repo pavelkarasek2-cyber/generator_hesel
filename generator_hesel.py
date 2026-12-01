@@ -1,6 +1,8 @@
 import string
 import random
+from znak import heslo_symbol
 
+print(heslo_symbol)
 
 abeceda = list(string.ascii_lowercase)
 specialni = ["=", "/", "@", "#", "!", ".", ".", ","]
