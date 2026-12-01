@@ -1,9 +1,7 @@
 import string
 import random
-from znak import heslo_symbol
 
 
-print(heslo_symbol)
 abeceda = list(string.ascii_lowercase)
 specialni = ["=", "/", "@", "#", "!", ".", ".", ","]
 cisla = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"]
